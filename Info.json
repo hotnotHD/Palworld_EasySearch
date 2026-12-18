@@ -1,0 +1,24 @@
+{
+  "ModName": "EasySearch - русский поиск",
+  "PackageName": "EasySearch",
+  "Thumbnail": "thumbnail.png",
+  "Version": "0.2.2",
+  "DebugMode": false,
+  "Author": "hotnotHD",
+  "Dependencies": [
+    "UE4SSExperimentalPW"
+  ],
+  "Tags": [
+    "UE4SS",
+    "User Interface",
+    "Utilities"
+  ],
+  "InstallRule": [
+    {
+      "Type": "Lua",
+      "Targets": [
+        "./Scripts"
+      ]
+    }
+  ]
+}
