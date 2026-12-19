@@ -1,4 +1,4 @@
-print("[EasySearch] 0.2.2 Paldex, technology and Palbox search loaded\n")
+print("[EasySearch] 0.2.3 Paldex, technology and Palbox search loaded\n")
 
 -- Бюджеты защищают именно работу Lua-мода; ограничения самой игры не меняем.
 local MAX_QUERY_BYTES = 256
